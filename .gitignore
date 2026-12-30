@@ -3,6 +3,8 @@
 
 # Python cache
 __pycache__/
+tests/__pycache__/
+.venv/
 
 # Raw datasets (too large for git)
 data/raw/
@@ -10,20 +12,7 @@ data/raw/
 # Practice files
 practice/lupixele/
 practice/solo/
-
-# Test cache
-tests/__pycache__/
-
-# __pycache__/
-.ipynb_checkpoints/
-.venv/
-.ipynb_checkpoints/scoring-checkpoint.py
-practice/ratan/.ipynb_checkpoints/hello-checkpoint.py
 practice/ratan/hello.py
 
-# vs code
+# VS Code
 .vscode/
-
-#checkpoint
-.ipynb_checkpoints/scoring-checkpoint.py
-practice/ratan/.ipynb_checkpoints/
